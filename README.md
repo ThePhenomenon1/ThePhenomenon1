@@ -3,7 +3,7 @@
 
 # ThePhenomenon1
 
-5 years 5 months ago, July 2021, I didn't know Python. Over 18 200 hours of computer programming - 1 968 days later - I am a Python/JavaScript Full-Stack Developer.
+5 years 5 months ago, July 2021, I didn't know Python. Over 18 200 hours of computer programming - 1 969 days later - I am a Python/JavaScript Full-Stack Developer.
 
 Building at https://www.myroots.ug.
 
